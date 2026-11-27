@@ -8,7 +8,7 @@ import { IconWhatsapp, IconCheck } from "./Icons.jsx";
  * Para conectarlo a un CRM o correo, reemplaza la función `enviar`.
  * fields: [{ name, label, type, options, required, full }]
  */
-export default function LeadForm({ titulo, subtitulo, fields, asunto, boton = "Enviar por WhatsApp", initial = {} }) {
+export default function LeadForm({ titulo, subtitulo, fields, asunto, boton = "Enviar por WhatsApp", initial = {}, wa = waLink }) {
   const [data, setData] = useState(initial);
   const [acepta, setAcepta] = useState(false);
   const [enviado, setEnviado] = useState(false);
@@ -20,7 +20,7 @@ export default function LeadForm({ titulo, subtitulo, fields, asunto, boton = "E
   const enviar = (e) => {
     e.preventDefault();
     const lineas = fields.map((f) => `• ${f.label}: ${data[f.name] || "—"}`).join("\n");
-    window.open(waLink(`*${asunto}*\n${lineas}`), "_blank", "noopener");
+    window.open(wa(`*${asunto}*\n${lineas}`), "_blank", "noopener");
     setEnviado(true);
   };
 

@@ -79,7 +79,7 @@ button { cursor: pointer; }
 .nav.is-scrolled::before { top: 0; box-shadow: 0 10px 30px -10px rgba(0,0,0,.45); }
 .nav__logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 .nav__logo img { height: 34px; width: auto; }
-.nav__logo span { font-family: var(--f-display); font-weight: 700; text-transform: uppercase; letter-spacing: .14em; font-size: .95rem; padding-left: 10px; border-left: 1px solid rgba(255,255,255,.3); }
+.nav__logo .nav__logo-sumoto { height: 15px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,.3); }
 .nav__links { display: flex; align-items: stretch; margin-left: auto; height: 100%; }
 .nav__item { display: flex; }
 .nav__link { position: relative; display: inline-flex; align-items: center; gap: 4px; padding: 0 13px; font-family: var(--f-display); font-weight: 600; font-size: 1.08rem; letter-spacing: .03em; text-transform: uppercase; color: #d5e0ea; transition: color .2s; }
@@ -435,7 +435,9 @@ button { cursor: pointer; }
 .footer { position: relative; padding: 60px 0 24px; background: var(--night); color: #b9c6d2; overflow: hidden; }
 .footer__stripe { position: absolute; top: 0; left: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--red) 0 70%, var(--navy) 70%); }
 .footer__grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.4fr; gap: 32px; }
+.footer__logos { display: flex; align-items: center; gap: 14px; }
 .footer__brand img { height: 44px; width: auto; }
+.footer__brand .footer__logo-sumoto { height: 16px; padding-left: 14px; border-left: 1px solid rgba(255,255,255,.3); }
 .footer__brand p { max-width: 36ch; margin: 14px 0; font-size: .9rem; }
 .footer h4 { margin: 6px 0 14px; font-family: var(--f-display); font-size: 1rem; letter-spacing: .12em; text-transform: uppercase; color: #fff; }
 .footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: .92rem; }
@@ -481,6 +483,7 @@ button { cursor: pointer; }
   .nav__topInner span { display: none; }
   .nav__topInner { justify-content: flex-end; }
   .nav__logo img { height: 32px; }
+  .nav__logo .nav__logo-sumoto { height: 13px; }
   .hx { min-height: auto; }
   .hx__stripes { width: 90%; right: -40%; opacity: .7; }
   .hx__inner { grid-template-columns: 1fr; padding-top: 20px; }

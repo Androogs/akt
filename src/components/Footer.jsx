@@ -19,7 +19,10 @@ export default function Footer() {
       <div className="footer__stripe" aria-hidden="true" />
       <div className="container footer__grid">
         <div className="footer__brand">
-          <img src="/akt-logo-white-crop.png" alt="AKT Motos" />
+          <div className="footer__logos">
+            <img src="/akt-logo-white-crop.png" alt="AKT Motos" />
+            <img src="/sumoto-logo.png" alt="Sumoto S.A." className="footer__logo-sumoto" />
+          </div>
           <p>{dealer.businessName} · Concesionario oficial AKT Motos en {dealer.city}. Venta, financiación, taller y repuestos originales.</p>
           <div className="footer__social">
             {redes.map(([href, Icon, label]) => (

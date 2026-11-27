@@ -35,7 +35,7 @@ export default function Navbar() {
       <div className="container nav__bar">
         <Link to="/" className="nav__logo" aria-label="AKT Valle – inicio">
           <img src="/akt-logo-white-crop.png" alt="AKT Motos" />
-          <span>Sumoto S.A.</span>
+          <img src="/sumoto-logo.png" alt="Sumoto S.A." className="nav__logo-sumoto" />
         </Link>
 
         <nav className="nav__links" aria-label="Principal">
